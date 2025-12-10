@@ -1,6 +1,10 @@
 # 🚀 Enterprise-Level RAG System
 
-A complete enterprise-level RAG system implementing all 18 techniques from the [RAG from Scratch](https://www.youtube.com/playlist?list=PLfaIDFEXuae2LXbO1_PKyVJiQ23ZztA0x) series.
+## 🙏 Acknowledgments
+
+This project is based on the [RAG from Scratch](https://github.com/langchain-ai/rag-from-scratch) series by the LangChain team, implementing a complete enterprise-level RAG system.
+
+![rag_detail_v2](enterprise_level_rag/docs/arch.png)
 
 ---
 
@@ -358,14 +362,3 @@ ruff check enterprise_rag
 ## 📝 License
 
 MIT License
-
----
-
-## 🙏 Acknowledgments
-
-This project is based on the [RAG from Scratch](https://github.com/langchain-ai/rag-from-scratch) series by the LangChain team, implementing a complete enterprise-level RAG system.
-
----
-
-**Last Updated**: 2025-12-10  
-**Project Status**: ✅ Production Ready
